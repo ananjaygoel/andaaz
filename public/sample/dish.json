@@ -1,0 +1,142 @@
+{
+ "id": "sample",
+ "title": "Rebuçados de caramelo",
+ "cook": "Dolorosa",
+ "language": "Portuguese",
+ "video": "/sample/video.mp4",
+ "cover": "/sample/step-5.jpg",
+ "pan": "/sample/pan.mp4",
+ "panStep": 1,
+ "length": 100.4,
+ "credit": "Dolorosa dos Santos, 84, was filmed in Bouça Cova, Portugal, by Agência Lusa (CC BY 3.0, trimmed). Gemini wrote this recipe from the video; we removed one quote it credited to her that was her sister’s. The sample pan is “Сахар1” by Aniskov (CC BY-SA 4.0, re-encoded). Neither is connected with Andaaz.",
+ "recipe": {
+  "title": "Rebuçados de caramelo",
+  "summary": "Two-ingredient traditional Portuguese caramel drops made from just sugar and water, hand-cut and stamped flat while piping hot into patterned coin shapes.",
+  "ingredients": [
+   {
+    "name": "Sugar [açúcar]",
+    "amount": "not stated",
+    "estimate": "",
+    "basis": "guessed"
+   },
+   {
+    "name": "Water [água]",
+    "amount": "not stated",
+    "estimate": "",
+    "basis": "guessed"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Boil sugar and water",
+    "instruction": "Heat sugar and water together in a small metal saucepan over an open gas flame, gently swirling the pan with a cloth until the mixture reaches the golden caramel stage.",
+    "in_their_words": "Se não tiverem aquele ponto, tanto pode ficar queimados, que eu já deitei muitos quilos deles para fora, como podem ficar outra vez em terrão de açúcar.",
+    "translation": "If they are not at that exact point, they can either burn—I have thrown away many kilos of them—or turn back into lumps of sugar.",
+    "start": 0,
+    "end": 16,
+    "cue": {
+     "description": "The syrup bubbles rapidly across the entire surface of the pan and turns an even amber-gold color.",
+     "sense": "sight",
+     "frame": 13,
+     "image": "/sample/step-1.jpg"
+    },
+    "watch_for": [
+     "Overcooking burns the caramel and ruins the whole batch.",
+     "Under-cooking causes the syrup to turn back into solid lumps of crystallized sugar."
+    ]
+   },
+   {
+    "title": "Gather hot caramel on tray",
+    "instruction": "Turn a small portion of the hot caramel onto a large flat metal tray and quickly gather and fold it using a wide metal spatula and a knife while it is still fluid and pliable.",
+    "in_their_words": "E tem que ser tudo em quente! Porque frio não vai nada.",
+    "translation": "And everything has to be done while it is hot! Because cold, nothing works.",
+    "start": 23,
+    "end": 29,
+    "cue": {
+     "description": "The caramel stays glossy, thick, and flexible enough to slide and fold on the metal tray with the spatula.",
+     "sense": "sight",
+     "frame": 27,
+     "image": "/sample/step-2.jpg"
+    },
+    "watch_for": [
+     "Letting the caramel cool before working it causes it to harden so it can no longer be shaped."
+    ]
+   },
+   {
+    "title": "Cut coin-sized drops",
+    "instruction": "Hold the warm caramel mass on the wide metal spatula and slice off small, evenly spaced rounded drops onto the metal tray in neat rows using a knife.",
+    "in_their_words": "",
+    "translation": "",
+    "start": 30,
+    "end": 42,
+    "cue": {
+     "description": "The drops sit in neat rows as glossy, slightly flattened amber rounds on the tray.",
+     "sense": "sight",
+     "frame": 35,
+     "image": "/sample/step-3.jpg"
+    },
+    "watch_for": [
+     "Working too slowly allows the caramel on the spatula to stiffen before clean drops can be cut."
+    ]
+   },
+   {
+    "title": "Snip and stamp coins",
+    "instruction": "Snip off small blobs of warm caramel with scissors onto the tray while a helper immediately presses each warm drop flat against the metal sheet using a cylindrical metal stamp to imprint a raised pattern.",
+    "in_their_words": "",
+    "translation": "",
+    "start": 48,
+    "end": 58,
+    "cue": {
+     "description": "Each drop is flattened into a thin, coin-shaped disc showing a crisp embossed pattern on its surface.",
+     "sense": "sight",
+     "frame": 57,
+     "image": "/sample/step-4.jpg"
+    },
+    "watch_for": [
+     "Skipping the stamp leaves plain rounded balls instead of flat, patterned coins."
+    ]
+   },
+   {
+    "title": "Cool and gather candies",
+    "instruction": "Leave the stamped caramel coins on the metal tray until they cool and harden completely, then slide them together into a pile on the tray.",
+    "in_their_words": "",
+    "translation": "",
+    "start": 60,
+    "end": 69,
+    "cue": {
+     "description": "The caramel coins are completely solid, translucent golden, and release cleanly from the tray when pushed together without sticking or bending.",
+     "sense": "sight",
+     "frame": 66,
+     "image": "/sample/step-5.jpg"
+    },
+    "watch_for": []
+   },
+   {
+    "title": "Bag finished candies",
+    "instruction": "Place the cooled, hardened caramel candies into small clear plastic bags and tie each bag closed with raffia string.",
+    "in_their_words": "",
+    "translation": "",
+    "start": 84,
+    "end": 99,
+    "cue": {
+     "description": "The hardened candies are sealed inside small clear plastic bags tied neatly with raffia string.",
+     "sense": "sight",
+     "frame": 95,
+     "image": "/sample/step-6.jpg"
+    },
+    "watch_for": []
+   }
+  ],
+  "unknowns": [
+   "Exact weights and ratio of sugar to water used.",
+   "The type of sugar used (such as white granulated sugar).",
+   "Exact boiling time or target temperature needed to hit the right caramel point.",
+   "Whether the syrup is stirred before coming to a boil or only swirled in the pan.",
+   "Whether the metal tray, spatula, knife, scissors, or stamp are greased to prevent sticking.",
+   "How the hot caramel is transferred into the shallow white plate seen beside the tray.",
+   "How the other traditional shapes mentioned by the narrator (baskets, bracelets/rings, cigars/sticks, hooks) are formed from the warm caramel.",
+   "The exact dimensions and pattern of the metal stamp used to flatten the coins.",
+   "How long the stamped candies take to cool and harden completely."
+  ]
+ }
+}
