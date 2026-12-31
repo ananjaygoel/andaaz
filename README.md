@@ -2,6 +2,8 @@
 
 Learns a family dish by watching someone cook it, then coaches you through making it. ("Andaaz" is Hindi for cooking by feel.)
 
+**Live app:** https://andaaz-rust.vercel.app
+
 **Try the sample first:** it comes with a real recipe Gemini wrote from a news clip of an 84-year-old confectioner, and a video of someone else's sugar to "cook" with, so you don't need a kitchen.
 
 ## Run it
